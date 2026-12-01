@@ -1,0 +1,11 @@
+{
+  "name": "skillspector",
+  "owner": { "name": "francescogianese-ops" },
+  "plugins": [
+    {
+      "name": "skillspector",
+      "source": "./",
+      "description": "Security scanner for AI agent skills"
+    }
+  ]
+}
